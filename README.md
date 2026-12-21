@@ -1,5 +1,7 @@
 # TapeKit for Qt
 
+[Unstream](https://unstream.app/) developed and maintains this library for [DotTape](https://dottape.dev/). It works independently of the Unstream player.
+
 Import local [DotTape](https://dottape.dev/) files from a C++17 application on Windows or Linux. This header-only Qt 6.8 Core adapter runs the [TapeKit JS 0.1.0 reader](https://github.com/dottape/tapekit-js/tree/0.1.0) in an offline child process. Supply Node 24 and the complete reader source tree. No browser, web server, account or network request is involved.
 
 ## Try it
